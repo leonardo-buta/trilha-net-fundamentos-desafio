@@ -53,7 +53,8 @@ while (exibirMenu)
     }
 
     Console.WriteLine("Pressione uma tecla para continuar");
-    Console.ReadLine();
+    // alterei para readKey para a mensagem ser mais acertiva :)
+    Console.ReadKey();
 }
 
 Console.WriteLine("O programa se encerrou");
